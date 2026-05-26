@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.rigmaster.app-mergeDebugResources-47:/layout/fragment_selector.xml",
+        "source": "com.rigmaster.app-main-50:/layout/fragment_selector.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-mergeDebugResources-47:/layout/activity_main.xml",
+        "source": "com.rigmaster.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-mergeDebugResources-47:/layout/item_parte.xml",
+        "source": "com.rigmaster.app-main-50:/layout/item_parte.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-mergeDebugResources-47:/layout/item_new_ensamble.xml",
+        "source": "com.rigmaster.app-main-50:/layout/item_new_ensamble.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-mergeDebugResources-47:/layout/item_componente.xml",
+        "source": "com.rigmaster.app-main-50:/layout/item_componente.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-mergeDebugResources-47:/layout/item_ensamble.xml",
+        "source": "com.rigmaster.app-main-50:/layout/item_ensamble.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-mergeDebugResources-47:/layout/fragment_resumen.xml",
+        "source": "com.rigmaster.app-main-50:/layout/fragment_resumen.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-mergeDebugResources-47:/layout/fragment_dashboard.xml",
+        "source": "com.rigmaster.app-main-50:/layout/fragment_dashboard.xml"
+    }
+]

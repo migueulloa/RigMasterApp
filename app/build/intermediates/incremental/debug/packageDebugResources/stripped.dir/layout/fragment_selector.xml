@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RigMaster"
+        android:textColor="@color/colorPrimary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.05"
+        android:layout_marginBottom="14dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/selector_titulo"
+        android:textColor="@color/colorTextPrimary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="2dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/selector_sub"
+        android:textColor="@color/colorTextHint"
+        android:textSize="12sp"
+        android:layout_marginBottom="14dp"/>
+
+    <!-- Cart summary bar -->
+    <LinearLayout
+        android:id="@+id/llCartBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_card_rounded"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="10dp"
+        android:layout_marginBottom="12dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvCartInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0 componentes · $0"
+            android:textColor="@color/colorTextSecondary"
+            android:textSize="12sp"/>
+
+        <TextView
+            android:id="@+id/tvVerResumen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ver Resumen"
+            android:textColor="@color/black"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_btn_primary"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="6dp"/>
+    </LinearLayout>
+
+    <!-- Search bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_card_rounded"
+            android:paddingHorizontal="12dp"
+            android:layout_marginEnd="8dp">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:src="@drawable/ic_search"
+                android:layout_marginEnd="8dp"
+                app:tint="@color/colorTextHint"/>
+
+            <EditText
+                android:id="@+id/etSearch"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="@string/buscar_componentes"
+                android:textColorHint="@color/colorTextHint"
+                android:textColor="@color/colorTextSecondary"
+                android:textSize="13sp"
+                android:background="@null"
+                android:inputType="text"
+                android:maxLines="1"
+                android:imeOptions="actionSearch"/>
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@drawable/ic_filter"
+            android:padding="10dp"
+            android:background="@drawable/bg_card_rounded"
+            app:tint="@color/colorTextSecondary"/>
+    </LinearLayout>
+
+    <!-- Category chips scroll -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="14dp">
+
+        <LinearLayout
+            android:id="@+id/llChips"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView android:id="@+id/chipTodos" android:layout_width="wrap_content" android:layout_height="32dp" android:text="@string/cat_todos" android:textSize="12sp" android:textStyle="bold" android:gravity="center" android:paddingHorizontal="14dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_chip_active" android:textColor="@color/black"/>
+            <TextView android:id="@+id/chipCpu" android:layout_width="wrap_content" android:layout_height="32dp" android:text="@string/cat_cpu" android:textSize="12sp" android:textStyle="bold" android:gravity="center" android:paddingHorizontal="14dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_chip_inactive" android:textColor="@color/colorTextHint"/>
+            <TextView android:id="@+id/chipGpu" android:layout_width="wrap_content" android:layout_height="32dp" android:text="@string/cat_gpu" android:textSize="12sp" android:textStyle="bold" android:gravity="center" android:paddingHorizontal="14dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_chip_inactive" android:textColor="@color/colorTextHint"/>
+            <TextView android:id="@+id/chipRam" android:layout_width="wrap_content" android:layout_height="32dp" android:text="@string/cat_ram" android:textSize="12sp" android:textStyle="bold" android:gravity="center" android:paddingHorizontal="14dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_chip_inactive" android:textColor="@color/colorTextHint"/>
+            <TextView android:id="@+id/chipMobo" android:layout_width="wrap_content" android:layout_height="32dp" android:text="@string/cat_mobo" android:textSize="12sp" android:textStyle="bold" android:gravity="center" android:paddingHorizontal="14dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_chip_inactive" android:textColor="@color/colorTextHint"/>
+            <TextView android:id="@+id/chipSsd" android:layout_width="wrap_content" android:layout_height="32dp" android:text="@string/cat_ssd" android:textSize="12sp" android:textStyle="bold" android:gravity="center" android:paddingHorizontal="14dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_chip_inactive" android:textColor="@color/colorTextHint"/>
+            <TextView android:id="@+id/chipPsu" android:layout_width="wrap_content" android:layout_height="32dp" android:text="@string/cat_psu" android:textSize="12sp" android:textStyle="bold" android:gravity="center" android:paddingHorizontal="14dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_chip_inactive" android:textColor="@color/colorTextHint"/>
+            <TextView android:id="@+id/chipCase" android:layout_width="wrap_content" android:layout_height="32dp" android:text="@string/cat_case" android:textSize="12sp" android:textStyle="bold" android:gravity="center" android:paddingHorizontal="14dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_chip_inactive" android:textColor="@color/colorTextHint"/>
+            <TextView android:id="@+id/chipCool" android:layout_width="wrap_content" android:layout_height="32dp" android:text="@string/cat_cool" android:textSize="12sp" android:textStyle="bold" android:gravity="center" android:paddingHorizontal="14dp" android:background="@drawable/bg_chip_inactive" android:textColor="@color/colorTextHint"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Components RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvComponentes"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp"/>
+
+</LinearLayout>

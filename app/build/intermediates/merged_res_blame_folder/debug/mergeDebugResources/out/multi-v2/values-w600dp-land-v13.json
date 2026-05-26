@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.rigmaster.app-mergeDebugResources-46:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Migue\\.gradle\\caches\\transforms-4\\4b2ff059484d723a05731b489d719d2a\\transformed\\material-1.12.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}

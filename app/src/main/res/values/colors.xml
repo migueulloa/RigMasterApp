@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#00D4FF</color>
+    <color name="colorPrimaryVariant">#0099BB</color>
+    <color name="colorSecondary">#A855F7</color>
+    <color name="colorBackground">#0D0D14</color>
+    <color name="colorSurface">#12121E</color>
+    <color name="colorSurface2">#181828</color>
+    <color name="colorBorder">#1E1E2E</color>
+    <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#AAAAAA</color>
+    <color name="colorTextHint">#555555</color>
+    <color name="colorSuccess">#22C55E</color>
+    <color name="colorWarning">#F59E0B</color>
+    <color name="colorError">#EF4444</color>
+    <color name="colorGpu">#A855F7</color>
+    <color name="colorRam">#F59E0B</color>
+    <color name="colorMobo">#22C55E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="nav_inactive">#555555</color>
+</resources>

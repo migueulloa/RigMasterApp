@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RigMaster</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_explorar">Explorar</string>
+    <string name="nav_comunidad">Comunidad</string>
+    <string name="nav_perfil">Perfil</string>
+    <string name="mis_ensambles">Mis Ensambles</string>
+    <string name="mis_ensambles_sub">Gestiona y analiza tus configuraciones de hardware.</string>
+    <string name="crear_ensamble">Crear Nuevo Ensamble</string>
+    <string name="crear_ensamble_sub">Comienza desde cero con nuestro selector inteligente</string>
+    <string name="buscar_componentes">Buscar componentes...</string>
+    <string name="btn_agregar">+</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_compartir">Compartir</string>
+    <string name="resumen_titulo">Resumen</string>
+    <string name="presupuesto_est">Presupuesto est.</string>
+    <string name="project_name">Project Nexus</string>
+    <string name="project_sub">Gaming &amp; Render Workstation</string>
+    <string name="compatible">Compatible</string>
+    <string name="selector_titulo">Selector de Componentes</string>
+    <string name="selector_sub">Selecciona los componentes para tu build.</string>
+    <string name="componentes_seleccionados">Componentes Seleccionados</string>
+    <string name="compatibilidad_label">Compatibilidad</string>
+    <string name="psu_label">Potencia PSU</string>
+    <string name="dimensiones_label">Dimensiones</string>
+    <string name="cat_todos">Todos</string>
+    <string name="cat_cpu">CPU</string>
+    <string name="cat_gpu">GPU</string>
+    <string name="cat_ram">RAM</string>
+    <string name="cat_mobo">Placa Base</string>
+    <string name="cat_ssd">SSD</string>
+    <string name="cat_psu">Fuente</string>
+    <string name="cat_case">Gabinete</string>
+    <string name="cat_cool">Enfriamiento</string>
+</resources>

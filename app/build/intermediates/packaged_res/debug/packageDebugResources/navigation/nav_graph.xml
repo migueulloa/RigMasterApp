@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.rigmaster.app.ui.dashboard.DashboardFragment"
+        android:label="Inicio"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_selector"
+            app:destination="@id/selectorFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/selectorFragment"
+        android:name="com.rigmaster.app.ui.selector.SelectorFragment"
+        android:label="Explorar"
+        tools:layout="@layout/fragment_selector">
+        <action
+            android:id="@+id/action_selector_to_resumen"
+            app:destination="@id/resumenFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/resumenFragment"
+        android:name="com.rigmaster.app.ui.resumen.ResumenFragment"
+        android:label="Resumen"
+        tools:layout="@layout/fragment_resumen">
+        <action
+            android:id="@+id/action_resumen_to_dashboard"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/dashboardFragment"
+            app:popUpToInclusive="false"/>
+    </fragment>
+
+</navigation>

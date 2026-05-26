@@ -1,0 +1,206 @@
+[
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_desktop.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_desktop.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_chevron_right.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_fab.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_fab.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_person.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_card_dashed.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_card_dashed.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_card_rounded.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_card_rounded.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.rigmaster.app-main-50:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_nav_color_selector.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/nav_color_selector.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_home.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.rigmaster.app-main-50:/mipmap-xxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/layout_item_new_ensamble.xml.flat",
+        "source": "com.rigmaster.app-main-50:/layout/item_new_ensamble.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/anim_slide_in_right.xml.flat",
+        "source": "com.rigmaster.app-main-50:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/layout_item_componente.xml.flat",
+        "source": "com.rigmaster.app-main-50:/layout/item_componente.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_chip_compatible.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_chip_compatible.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_btn_primary.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_btn_primary.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "com.rigmaster.app-main-50:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/layout_fragment_resumen.xml.flat",
+        "source": "com.rigmaster.app-main-50:/layout/fragment_resumen.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_chip_active.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_chip_active.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/navigation_nav_graph.xml.flat",
+        "source": "com.rigmaster.app-main-50:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_share.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.rigmaster.app-main-50:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.rigmaster.app-main-50:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_search.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_hero.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_hero.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.rigmaster.app-main-50:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_check.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/layout_fragment_dashboard.xml.flat",
+        "source": "com.rigmaster.app-main-50:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "com.rigmaster.app-main-50:/mipmap-xhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_warning.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/layout_activity_main.xml.flat",
+        "source": "com.rigmaster.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_add_btn.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_add_btn.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_filter.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_filter.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/layout_item_parte.xml.flat",
+        "source": "com.rigmaster.app-main-50:/layout/item_parte.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.rigmaster.app-main-50:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_circle_surface.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_circle_surface.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_add.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_chip_inactive.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_chip_inactive.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_save.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_save.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.rigmaster.app-main-50:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/layout_item_ensamble.xml.flat",
+        "source": "com.rigmaster.app-main-50:/layout/item_ensamble.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/layout_fragment_selector.xml.flat",
+        "source": "com.rigmaster.app-main-50:/layout/fragment_selector.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.rigmaster.app-main-50:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_btn_secondary.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_btn_secondary.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_comp_icon.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_comp_icon.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/anim_slide_out_left.xml.flat",
+        "source": "com.rigmaster.app-main-50:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_ic_people.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/ic_people.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.rigmaster.app-main-50:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_chip_warning.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_chip_warning.xml"
+    },
+    {
+        "merged": "com.rigmaster.app-debug-48:/drawable_bg_add_btn_added.xml.flat",
+        "source": "com.rigmaster.app-main-50:/drawable/bg_add_btn_added.xml"
+    }
+]
